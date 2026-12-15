@@ -1,8 +1,8 @@
 # Projects
 
-Hello, I am currently a third year computer science student at WLU! These are coding projects that I've created using python/java/html/css.
+Hello, I am a 4th yr computer science student at WLU! These are coding projects that I've created using python/java/html/css.
 
-Project 1: Password Generator [Python]
+Project 1: Password Generator [Python/HTML]
 
 Need a password that's secure? This 10-Digit Random Password Generator delivers exactly that! Generate a unique, 10-digit alphanumeric password in seconds to keep your data safe!
 
